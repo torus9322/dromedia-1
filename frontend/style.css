@@ -1,0 +1,36 @@
+body {
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  color: #00fff7;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 60%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  background: black;
+  color: #00fff7;
+  border: 1px solid #00fff7;
+  padding: 10px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 30px;
+  background: #00fff7;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+pre {
+  text-align: left;
+  background: black;
+  padding: 15px;
+  margin-top: 20px;
+}
